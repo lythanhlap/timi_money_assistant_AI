@@ -6,3 +6,6 @@ Thumbs.db
 *.ntvs*
 *.njsproj
 *.sln
+
+app_release/
+*.apk
