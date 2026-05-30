@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1032801231880",
+    "project_id": "ai-money-assistant-app-noti",
+    "storage_bucket": "ai-money-assistant-app-noti.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1032801231880:android:1ce679eb73f6224cc85dbd",
+        "android_client_info": {
+          "package_name": "com.example.ai_money_assistant_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1032801231880-qrtbb53n9ombcgfqgurkrp1kg22iugar.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ai_money_assistant_app",
+            "certificate_hash": "e3cc0db376c52315f13ba7d2da2efb102bb4b85b"
+          }
+        },
+        {
+          "client_id": "1032801231880-df4aq0np0ojff6ham1tp7k463ueh02v4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9mE8RLKe_0Wc3yl1VRxkqtTtJwCt6EnE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1032801231880-df4aq0np0ojff6ham1tp7k463ueh02v4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1032801231880-qkmlb7lkq6a7nmdsv188fsein9ortm66.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.aiMoneyAssistantApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
