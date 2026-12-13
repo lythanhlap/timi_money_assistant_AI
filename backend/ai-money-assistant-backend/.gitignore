@@ -1,5 +1,6 @@
 node_modules
 .env
+.env.production
 my_note
 knex_create_table_script.md
 *.log
